@@ -15,15 +15,7 @@ I work with Python, Java, and C. Right now, I'm learning data structures, graph 
 - **Languages:** Python, Java, C
 - **Currently learning:** Data Structures, Graph Theory, Problem Solving
 - **Tools:** Git, GitHub, VS Code
-
-## Projects
-
-### RepoIntel
-A Python tool that checks code quality and reports common issues.
-
-### ReviewPulse
-A product review analysis project that studies customer sentiment and review trends.
-
+  
 ## Current Goals
 - Improve problem-solving skills
 - Build useful projects
